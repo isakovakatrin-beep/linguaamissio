@@ -1,0 +1,44 @@
+footer h2 {
+  font-size: clamp(18px, 3vw, 23px);
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-name {
+  max-width: 250px;
+  text-align: left;
+}
+
+.footer-group {
+  text-align: center;
+}
+
+.footer-desc {
+  text-align: right;
+  max-width: 390px;
+  padding-bottom: 35px;
+}
+
+@media (max-width: 1040px) {
+  footer {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .footer-name {
+    text-align: center;
+  }
+
+  .footer-group {
+    text-align: center;
+  }
+
+  .footer-desc {
+    text-align: center;
+  }
+}

@@ -1,0 +1,39 @@
+body {
+  background-color: #000000;
+  color: #FFFFFF;
+}
+
+h2 {
+  font-family: 'Geist Mono', sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+
+h5 {
+  font-family: 'Geist Mono', sans-serif;
+  font-weight: 300;
+  text-transform: lowercase;
+}
+
+p {
+  font-family: 'Geist Mono', sans-serif;
+  font-weight: 300;
+}
+
+span {
+  font-family: 'Inter', sans-serif;
+  font-weight: 400;
+  text-transform: lowercase;
+}
+
+.container {
+  max-width: 1366px;
+  margin: 0 auto;
+  padding: 0 10px;
+}

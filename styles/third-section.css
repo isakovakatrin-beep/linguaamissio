@@ -1,0 +1,23 @@
+.third-section {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  padding-top: 25px;
+  flex-wrap: wrap;
+}
+
+.circle {
+  width: clamp(55px, 5vw, 78px);
+  height: clamp(55px, 5vw, 78px);
+  max-width: 78px;
+  max-height: 78px;
+  border-radius: 50%;
+  background-color: #D9D9D9;
+  box-sizing: border-box;
+  transition: all 0.1s ease;
+}
+
+.circle.active {
+  background-color: transparent;
+  border: 6px solid #fff;
+}
